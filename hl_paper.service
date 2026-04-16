@@ -1,0 +1,15 @@
+[Unit]
+Description=FundingFarmer — HyperLiquid Funding Rate Paper Trader
+After=network.target
+
+[Service]
+Type=simple
+User=olie
+WorkingDirectory=/home/olie/bots/hl_paper
+ExecStart=/usr/bin/python3 main.py
+Restart=always
+RestartSec=10
+EnvironmentFile=/home/olie/bots/hl_paper/.env
+
+[Install]
+WantedBy=multi-user.target
